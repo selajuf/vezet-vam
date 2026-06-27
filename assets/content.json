@@ -1,0 +1,869 @@
+{
+  "site_info": {
+    "name": "ВезётВам — доставка продуктов в Новосибирске и области",
+    "url": "https://xn--80adalk6a2b9h.xn--p1ai",
+    "domain_display": "ВезётВам.рф",
+    "description": "Везёт Вам - служба доставки продуктов в Новосибирске. Доставка продуктов на дом по городу и окрестностям.",
+    "copyright": "2012–2025 Служба доставки продуктов в Новосибирске ВезётВам.рф",
+    "site_designer": "Создание сайта — Сибиряки (http://xn----8sbb1abajeltdhwk8s.xn--p1ai/)"
+  },
+  "contacts": {
+    "address": "г. Новосибирск, ул. Лазурная, 14",
+    "phone": "+7 (383) 255-00-60",
+    "whatsapp": "+7-962-835-00-60",
+    "email": "info@wezetwam.ru",
+    "social": {
+      "instagram": "https://www.instagram.com/vezetvamrf/",
+      "vk": "https://vk.com/wezetwam"
+    },
+    "working_hours": "с 9-00 до 23-00 в выходные и праздники до 01 часа ночи",
+    "sunday_notice": "Воскресенье ВЫХОДНОЙ!!!"
+  },
+  "features": [
+    "ДОСТАВКА ДЛЯ ЗАКАЗОВ ОТ 45₽",
+    "ГОРЯЧАЯ ЛИНИЯ",
+    "КАРТА ПОСТОЯЯННОГО ПОКУПАТЕЛЯ",
+    "ГАРАНТИЯ ВОЗВРАТА ТОВАРА"
+  ],
+  "payment_methods": ["VISA", "MasterCard"],
+  "navigation": [
+    {"title": "Главная", "url": "/"},
+    {"title": "О компании", "url": "/o-kompanii"},
+    {"title": "Доставка", "url": "/dostavka"},
+    {"title": "Оплата", "url": "/oplata"},
+    {"title": "Контакты", "url": "/contact"},
+    {"title": "Бизнесу", "url": "/business"}
+  ],
+  "footer_links": {
+    "information": [
+      {"title": "Главная", "url": "/"},
+      {"title": "О компании", "url": "/o-kompanii"},
+      {"title": "Доставка", "url": "/dostavka"},
+      {"title": "Оплата", "url": "/oplata"},
+      {"title": "Контакты", "url": "/contact"},
+      {"title": "Бизнесу", "url": "/business"}
+    ],
+    "buyer": [
+      {"title": "Первый раз на сайте?", "url": "/pervyj-raz-na-sajte"},
+      {"title": "Как сделать покупку через интернет-сайт?", "url": "/kak-sdelat-pokupku"},
+      {"title": "График работы", "url": "/grafik-raboty"},
+      {"title": "Дисконтные карты", "url": "/diskontnye-karty"},
+      {"title": "Публичная оферта", "url": "/publichnaya-oferta"}
+    ],
+    "good_to_know": [
+      {"title": "Поставщикам", "url": "/sotrudnichestvo"},
+      {"title": "Вакансии", "url": "/vakansii"}
+    ]
+  },
+  "categories": {
+    "homepage_categories": [
+      {"name": "Скидки", "image": "category-sales.jpg", "url": "/discounts"},
+      {"name": "Роллы", "image": "category-rolls.jpg", "url": "/catalog/rolly"},
+      {"name": "Куры & мясо", "image": "category-meat.jpg", "url": "/catalog/myaso"},
+      {"name": "Готовые блюда", "image": "category-ready-meals.jpg", "url": "/catalog/gotovye-blyuda"},
+      {"name": "Овощи", "image": "category-vegetables.jpg", "url": "/catalog/ovoschi-griby"},
+      {"name": "Фрукты", "image": "category-fruits.jpg", "url": "/catalog/frukty"},
+      {"name": "Свежая рыба", "image": "category-fish.jpg", "url": "/catalog/svezhemorozhenaya-ryba"},
+      {"name": "Колбасные изделия", "image": "category-sausage.jpg", "url": "/catalog/kolbasa-kolbasnye-izdeliya"},
+      {"name": "Детские товары", "image": "category-kids.jpg", "url": "/catalog/detskaya-radost-"}
+    ],
+    "full_catalog": [
+      {"name": "Алкоголь", "url": "/catalog/napitki", "subcategories": [
+        {"name": "Слабоалкогольные напитки", "url": "/catalog/pivo-i-slaboalkogolnye-napitki"},
+        {"name": "Свежее пиво и напитки из кег", "url": "/catalog/svezhee-pivo-i-napitki-iz-keg", "subcategories": [
+          {"name": "Акция два плюс один", "url": "/catalog/aktsiya-dva-plyus-odin"}
+        ]},
+        {"name": "Пиво бутылочное и баночное", "url": "/catalog/pivo-butylochnoe-i-banochnoe"},
+        {"name": "Водка", "url": "/catalog/vodka"},
+        {"name": "Вино, вермут, шампанское", "url": "/catalog/vino-vermut-shampanskoe"},
+        {"name": "Коньяк", "url": "/catalog/konyak", "subcategories": [
+          {"name": "Коньячные настойки сладкие", "url": "/catalog/konyachnye-nastojki-sladkie"}
+        ]},
+        {"name": "Виски, текила, ром, ликёр, джин", "url": "/catalog/viski-tekila-rom-liker"},
+        {"name": "Горькие настойки", "url": "/catalog/gorkie-nastojki"}
+      ]},
+      {"name": "Бытовая химия", "url": "/catalog/bytovaya-himiya"},
+      {"name": "Роллы", "url": "/catalog/rolly"},
+      {"name": "Готовые блюда", "url": "/catalog/gotovye-blyuda"},
+      {"name": "Соки, нектары, морсы", "url": "/catalog/soki-nektary-morsy", "subcategories": [
+        {"name": "Свежевыжатые натуральные соки на розлив", "url": "/catalog/svezhevyzhatye-naturalnye-soki-na-rozliv"}
+      ]},
+      {"name": "Газированная и негазированная вода", "url": "/catalog/napitki-vody"},
+      {"name": "Молочные продукты", "url": "/catalog/molochnye-produkty", "subcategories": [
+        {"name": "Молоко, молочные коктейли", "url": "/catalog/moloko-molochnye-koktejli"},
+        {"name": "Кефир, кисломолочные продукты", "url": "/catalog/kefir-kislomolochnye-produkty"},
+        {"name": "Сметана, сливки", "url": "/catalog/smetana-slivki"},
+        {"name": "Масло сливочное", "url": "/catalog/maslo-slivochnoe"},
+        {"name": "Йогурты, десерты, творожки", "url": "/catalog/jogurty-deserty-tvorozhki"},
+        {"name": "Сыры", "url": "/catalog/syry"},
+        {"name": "Сыры плавленые, творожные", "url": "/catalog/syry-plavlenye"}
+      ]},
+      {"name": "Масла растительные", "url": "/catalog/masla-rastitelnye"},
+      {"name": "Яйцо", "url": "/catalog/yajtso"},
+      {"name": "Бульоны, супы, пюре, вторые блюда", "url": "/catalog/bulony-supy-pyure-vtorye-blyuda"},
+      {"name": "Сахар и соль", "url": "/catalog/sahar-i-sol"},
+      {"name": "Маргарины, спреды и жиры", "url": "/catalog/margariny-spredy-i-zhiry"},
+      {"name": "Майонез", "url": "/catalog/majonez"},
+      {"name": "Кетчупы, томатные пасты, соусы", "url": "/catalog/ketchupy-tomatnye-pasty-sousy"},
+      {"name": "Макаронные изделия", "url": "/catalog/makaronnye-izdeliya"},
+      {"name": "Уксус, горчица, хрен, аджика", "url": "/catalog/uksus-gorchitsa-hren"},
+      {"name": "Крупы, мука", "url": "/catalog/krupy"},
+      {"name": "Хлебобулочные изделия", "url": "/catalog/hlebobulochnye-izdeliya"},
+      {"name": "Чай", "url": "/catalog/chaj", "subcategories": [
+        {"name": "Чай пакетированный", "url": "/catalog/chaj-paketirovannyj"},
+        {"name": "Чай фасованный", "url": "/catalog/chaj-fasovannyj"},
+        {"name": "Чай чёрный", "url": "/catalog/chaj-chernyj"},
+        {"name": "Чай зелёный", "url": "/catalog/chaj-zelenyj"}
+      ]},
+      {"name": "Кофе, какао", "url": "/catalog/kofe-kakao"},
+      {"name": "Охлажденное Мясо", "url": "/catalog/myaso", "subcategories": [
+        {"name": "Куры", "url": "/catalog/kury"},
+        {"name": "Говядина", "url": "/catalog/-govyadina"},
+        {"name": "Свинина", "url": "/catalog/-svinina"}
+      ]},
+      {"name": "Охлажденная рыба", "url": "/catalog/ohlazhdennaya-ryba"},
+      {"name": "Свежемороженая рыба", "url": "/catalog/svezhemorozhenaya-ryba"},
+      {"name": "Замороженные полуфабрикаты", "url": "/catalog/zamorozhennye-polufabrikaty"},
+      {"name": "Замороженные овощи, грибы, ягоды", "url": "/catalog/zamorozhennye-ovoschi-griby-yagody"},
+      {"name": "Колбаса, колбасные изделия", "url": "/catalog/kolbasa-kolbasnye-izdeliya"},
+      {"name": "Жевательная резинка, освежающие леденцы", "url": "/catalog/zhevatelnaya-rezinka-osvezhayuschie-ledentsy"},
+      {"name": "Мороженое", "url": "/catalog/morozhenoe"},
+      {"name": "Морепродукты", "url": "/catalog/moreprodukty"},
+      {"name": "Консервы", "url": "/catalog/konservy", "subcategories": [
+        {"name": "Консервы рыбные", "url": "/catalog/konservy-rybnye"},
+        {"name": "Консервы овощные", "url": "/catalog/konservy-ovoschnye"},
+        {"name": "Консервы мясные", "url": "/catalog/konservy-myasnye"},
+        {"name": "Консервы фруктовые, джем", "url": "/catalog/konservy-fruktovye"},
+        {"name": "Консервы грибные", "url": "/catalog/konservy-gribnye-"}
+      ]},
+      {"name": "Овощи, грибы", "url": "/catalog/ovoschi-griby"},
+      {"name": "Фрукты, орехи", "url": "/catalog/frukty"},
+      {"name": "Закуски к пиву", "url": "/catalog/zakuski-k-pivu", "subcategories": [
+        {"name": "Семечки", "url": "/catalog/semechki"},
+        {"name": "Рыбная кулинария", "url": "/catalog/rybnaya-kulinariya"},
+        {"name": "Рыбка к пиву холодного копчения", "url": "/catalog/rybka-k-pivu-holodnogo-kopcheniya"},
+        {"name": "Рыбка к пиву горячего копчения", "url": "/catalog/rybka-k-pivu-goryachego-kopcheniya"},
+        {"name": "Арахис, фисташки", "url": "/catalog/arahis-fistashki"},
+        {"name": "Рыбка к пиву солёно-сушеная", "url": "/catalog/rybka-k-pivu-soleno-sushenaya"},
+        {"name": "Чипсы, сухарики, сыр к пиву", "url": "/catalog/chipsy-suhariki-syr-k-pivu"},
+        {"name": "Рыбка к пиву вяленая", "url": "/catalog/rybka-k-pivu-vyalenaya"}
+      ]},
+      {"name": "Пресервы", "url": "/catalog/preservy"},
+      {"name": "Кондитерские изделия", "url": "/catalog/konditerskie-izdeliya", "subcategories": [
+        {"name": "Шоколад, шоколадные батончики", "url": "/catalog/shokolad-shokoladnye-batonchiki"},
+        {"name": "Конфеты в коробках", "url": "/catalog/konfety-v-korobkah"},
+        {"name": "Печенье, вафли, пряники, пирожные", "url": "/catalog/pechene-vafli-pryaniki"},
+        {"name": "Конфеты", "url": "/catalog/konfety"}
+      ]},
+      {"name": "Мёд", "url": "/catalog/med"},
+      {"name": "Посуда, химия, салфетки", "url": "/catalog/posuda-himiya-salfetki"},
+      {"name": "Карты игральные, батарейки", "url": "/catalog/karty-igralnye-batarejki"},
+      {"name": "Презервативы", "url": "/catalog/prezervativy"},
+      {"name": "Сухие завтраки", "url": "/catalog/suhie-zavtraki"},
+      {"name": "Приправы, специи, кисель", "url": "/catalog/pripravy-spetsii"},
+      {"name": "Товары для животных", "url": "/catalog/tovary-dlya-zhivotnyh_2", "subcategories": [
+        {"name": "Товары для кошек", "url": "/catalog/tovary-dlya-koshek"},
+        {"name": "Товары для собак", "url": "/catalog/tovary-dlya-sobak"}
+      ]},
+      {"name": "Для детей", "url": "/catalog/detskaya-radost-"},
+      {"name": "Детское питание", "url": "/catalog/detskoe-pitanie"},
+      {"name": "Лёд", "url": "/catalog/led"}
+    ]
+  },
+  "products": {
+    "discounts": [
+      {
+        "name": "Пельмени \"Домашняя кухня\" Классические вес.",
+        "original_price": 530,
+        "sale_price": 449,
+        "unit": "за кг",
+        "image": "prod-pelmeni.jpg"
+      },
+      {
+        "name": "Маска медицинская 1 шт.",
+        "original_price": 10,
+        "sale_price": 6,
+        "unit": "руб",
+        "image": "prod-mask.png"
+      },
+      {
+        "name": "Цветная капуста \"Флорекс\" 400 г.",
+        "original_price": 188,
+        "sale_price": 168,
+        "unit": "руб",
+        "image": "prod-cvetnaya-kapusta.jpg"
+      },
+      {
+        "name": "Гречневая крупа (Высший сорт) \"Агро Мастер\" 800 гр.",
+        "original_price": 118,
+        "sale_price": 86,
+        "unit": "руб",
+        "image": "prod-grechka.png"
+      },
+      {
+        "name": "Орехи грецкие очищенные",
+        "original_price": 1370,
+        "sale_price": 1120,
+        "unit": "за кг",
+        "image": "prod-orehi.jpg"
+      }
+    ],
+    "new_arrivals": [
+      {
+        "name": "Рубленная котлета из куриной грудки \"Курочка ряба\" (Домашний повар) вес. 1 кг.",
+        "price": 852,
+        "unit": "за кг",
+        "image": "prod-kotleta.jpg"
+      },
+      {
+        "name": "Гречка по-купечески 300 гр. 100% натуральный продукт",
+        "price": 285,
+        "unit": "руб",
+        "image": "prod-grechka-kupecheski.jpg"
+      },
+      {
+        "name": "Семга свежемороженая вес.",
+        "price": 2000,
+        "unit": "за кг",
+        "image": "prod-semga.jpg"
+      },
+      {
+        "name": "Солянка сборная из деликатесов (Домашнее производство) 1 шт",
+        "price": 250,
+        "unit": "руб",
+        "image": "prod-solyanka.jpg"
+      },
+      {
+        "name": "Окорочка п/к (КМК) 1 кг.",
+        "price": 555,
+        "unit": "за кг",
+        "image": "prod-okorochka.jpg"
+      },
+      {
+        "name": "Суповой набор из курицы вес.",
+        "price": 165,
+        "unit": "за кг",
+        "image": "prod-supovoy-nabor.jpg"
+      },
+      {
+        "name": "Легкое говяжье вес.",
+        "price": 225,
+        "unit": "за кг",
+        "image": "prod-legkoe.jpg"
+      },
+      {
+        "name": "Сердце говяжье вес.",
+        "price": 450,
+        "unit": "за кг",
+        "image": "prod-serdtse.jpg"
+      },
+      {
+        "name": "Суповой набор мясной из говядины вес.",
+        "price": 252,
+        "unit": "за кг",
+        "image": "prod-supnabor-gov.jpg"
+      },
+      {
+        "name": "Грудинка говядины (борщевая) вес.",
+        "price": 1080,
+        "unit": "за кг",
+        "image": "prod-grudinka.jpg"
+      },
+      {
+        "name": "Антрекот говядины вес.",
+        "price": 930,
+        "unit": "за кг",
+        "image": "prod-antrekot.jpg"
+      },
+      {
+        "name": "Печень говядины вес.",
+        "price": 570,
+        "unit": "за кг",
+        "image": "prod-pechen.jpg"
+      }
+    ],
+    "bestsellers": [
+      {
+        "name": "Жевательная конфета с начинкой \"Molang\" 14 гр.(клубника,манго)1шт.",
+        "price": 58,
+        "unit": "руб",
+        "image": "prod-molang.jpg"
+      },
+      {
+        "name": "Аперитив \"Father's Old Barrel\"(\"фазерс олд баррель\") пятилетний Черная смородина 40% об. 0,5л",
+        "price": 980,
+        "unit": "руб",
+        "image": "prod-aperitiv.jpg"
+      },
+      {
+        "name": "Водка \"АМГ Угольная\" 40% (0,5 л)",
+        "price": 756,
+        "unit": "руб",
+        "image": "prod-vodka-ugolnaya.jpg"
+      },
+      {
+        "name": "Водка \"АМГ Мягкая\" 40% (0,5 л)",
+        "price": 756,
+        "unit": "руб",
+        "image": "prod-vodka-myagkaya.jpg"
+      },
+      {
+        "name": "ВИНО МОВИМЕНТО САНДЖОВЕЗЕ КР П/СЛ 9,5% 0,75Л(Италия)",
+        "price": 1100,
+        "unit": "руб",
+        "image": "prod-wine.png"
+      },
+      {
+        "name": "Виски купажированный \"Траблмейкер\" 0,5 л 40%",
+        "price": 1020,
+        "unit": "руб",
+        "image": "prod-whisky.jpg"
+      },
+      {
+        "name": "Пиво \"Ред Финч\" светлое 4,4% (ж/б. 0,45 л).",
+        "price": 117,
+        "unit": "руб",
+        "image": "prod-beer-can.jpg"
+      },
+      {
+        "name": "Пиво \"Ред Финч\" светлое 4,4% (бут. 0,45 л).",
+        "price": 117,
+        "unit": "руб",
+        "image": "prod-beer-bottle.jpg"
+      },
+      {
+        "name": "Окорочок цыпленка бройлера замороженный вес.",
+        "price": 400,
+        "unit": "за кг",
+        "image": "prod-okorochok.jpg"
+      }
+    ]
+  },
+  "promotional_banners": [
+    {"text": "Скидка 16 % Форель", "url": "/catalog/svezhemorozhenaya-ryba"},
+    {"text": "В современной упаковке Готовые блюда", "url": "/catalog/gotovye-blyuda"},
+    {"text": "Большая кастрюля Большая кастрюля", "url": "/products/pelmeni-bolshaya-kastryulya-po-domashnemu-800-g"}
+  ],
+  "additional_products_from_catalog": [
+    {
+      "name": "Жевательная конфета с начинкой \"Molang\" 14 гр.(клубника,манго)1шт.",
+      "price": 58,
+      "unit": "руб",
+      "image": "prod-molang.jpg"
+    },
+    {
+      "name": "Аперитив \"Father's Old Barrel\" пятилетний Черная смородина 40% об. 0,5л",
+      "price": 980,
+      "unit": "руб",
+      "image": "prod-aperitiv.jpg"
+    },
+    {
+      "name": "Водка \"АМГ Угольная\" 40% (0,5 л)",
+      "price": 756,
+      "unit": "руб",
+      "image": "prod-vodka-ugolnaya.jpg"
+    },
+    {
+      "name": "Водка \"АМГ Мягкая\" 40% (0,5 л)",
+      "price": 756,
+      "unit": "руб",
+      "image": "prod-vodka-myagkaya.jpg"
+    },
+    {
+      "name": "ВИНО МОВИМЕНТО САНДЖОВЕЗЕ КР П/СЛ 9,5% 0,75Л(Италия)",
+      "price": 1100,
+      "unit": "руб",
+      "image": "prod-wine.png"
+    },
+    {
+      "name": "Виски купажированный \"Траблмейкер\" 0,5 л 40%",
+      "price": 1020,
+      "unit": "руб",
+      "image": "prod-whisky.jpg"
+    },
+    {
+      "name": "Пиво \"Ред Финч\" светлое 4,4% (ж/б. 0,45 л).",
+      "price": 117,
+      "unit": "руб",
+      "image": "prod-beer-can.jpg"
+    },
+    {
+      "name": "Пиво \"Ред Финч\" светлое 4,4% (бут. 0,45 л).",
+      "price": 117,
+      "unit": "руб",
+      "image": "prod-beer-bottle.jpg"
+    },
+    {
+      "name": "Окорочок цыпленка бройлера замороженный вес.",
+      "price": 400,
+      "unit": "за кг",
+      "image": "prod-okorochok.jpg"
+    },
+    {
+      "name": "Свинина",
+      "price": null,
+      "unit": null,
+      "image": "prod-svinina.jpg"
+    },
+    {
+      "name": "Шашлык куриный",
+      "price": null,
+      "unit": null,
+      "image": "prod-shashlykkurinyj.png"
+    },
+    {
+      "name": "Грудинка говядины (борщевая) вес.",
+      "price": 1080,
+      "unit": "за кг",
+      "image": "prod-grudinka.jpg"
+    },
+    {
+      "name": "Антрекот говядины вес.",
+      "price": 930,
+      "unit": "за кг",
+      "image": "prod-antrekot.jpg"
+    },
+    {
+      "name": "Печень говядины вес.",
+      "price": 570,
+      "unit": "за кг",
+      "image": "prod-pechen.jpg"
+    },
+    {
+      "name": "Легкое говяжье вес.",
+      "price": 225,
+      "unit": "за кг",
+      "image": "prod-legkoe.jpg"
+    },
+    {
+      "name": "Сердце говяжье вес.",
+      "price": 450,
+      "unit": "за кг",
+      "image": "prod-serdtse.jpg"
+    },
+    {
+      "name": "Суповой набор мясной из говядины вес.",
+      "price": 252,
+      "unit": "за кг",
+      "image": "prod-supnabor-gov.jpg"
+    },
+    {
+      "name": "Суповой набор из курицы вес.",
+      "price": 165,
+      "unit": "за кг",
+      "image": "prod-supovoy-nabor.jpg"
+    },
+    {
+      "name": "Окорочка п/к (КМК) 1 кг.",
+      "price": 555,
+      "unit": "за кг",
+      "image": "prod-okorochka.jpg"
+    },
+    {
+      "name": "Лопатка",
+      "price": null,
+      "unit": null,
+      "image": "prod-lopatka.jpg"
+    },
+    {
+      "name": "Язык свиной",
+      "price": null,
+      "unit": null,
+      "image": "prod-jazyk-svinoj.jpg"
+    },
+    {
+      "name": "Гайда",
+      "price": null,
+      "unit": null,
+      "image": "prod-gaida.jpg"
+    },
+    {
+      "name": "Солянка сборная из деликатесов (Домашнее производство) 1 шт",
+      "price": 250,
+      "unit": "руб",
+      "image": "prod-solyanka.jpg"
+    },
+    {
+      "name": "Семга свежемороженая вес.",
+      "price": 2000,
+      "unit": "за кг",
+      "image": "prod-semga.jpg"
+    },
+    {
+      "name": "Рубленная котлета из куриной грудки \"Курочка ряба\" (Домашний повар) вес. 1 кг.",
+      "price": 852,
+      "unit": "за кг",
+      "image": "prod-kotleta.jpg"
+    },
+    {
+      "name": "Гречка по-купечески 300 гр. 100% натуральный продукт",
+      "price": 285,
+      "unit": "руб",
+      "image": "prod-grechka-kupecheski.jpg"
+    },
+    {
+      "name": "Арахис",
+      "price": null,
+      "unit": null,
+      "image": "prod-arahis.jpg"
+    },
+    {
+      "name": "Бодом",
+      "price": null,
+      "unit": null,
+      "image": "prod-bodom.jpg"
+    },
+    {
+      "name": "Фундук",
+      "price": null,
+      "unit": null,
+      "image": "prod-funduk.jpg"
+    },
+    {
+      "name": "Кешью (Wholesale cashew nuts)",
+      "price": null,
+      "unit": null,
+      "image": "prod-wholesale-cashew.jpg"
+    },
+    {
+      "name": "Орехи грецкие очищенные",
+      "original_price": 1370,
+      "sale_price": 1120,
+      "unit": "за кг",
+      "image": "prod-orehi.jpg"
+    },
+    {
+      "name": "Помело",
+      "price": null,
+      "unit": null,
+      "image": "prod-pomelo.jpg"
+    },
+    {
+      "name": "Арбуз (Watermelon)",
+      "price": null,
+      "unit": null,
+      "image": "prod-watermelon.jpg"
+    },
+    {
+      "name": "Яблоки Айдаред",
+      "price": null,
+      "unit": null,
+      "image": "prod-iabloki-aidared.jpg"
+    },
+    {
+      "name": "Яблоко (для детей)",
+      "price": null,
+      "unit": null,
+      "image": "prod-yabloko-dlya-detey.jpg"
+    },
+    {
+      "name": "Капуста",
+      "price": null,
+      "unit": null,
+      "image": "prod-cabbage.jpg"
+    },
+    {
+      "name": "Морковь",
+      "price": null,
+      "unit": null,
+      "image": "prod-carrot.jpg"
+    },
+    {
+      "name": "Чеснок",
+      "price": null,
+      "unit": null,
+      "image": "prod-chesnok.jpg"
+    },
+    {
+      "name": "Имбирь",
+      "price": null,
+      "unit": null,
+      "image": "prod-imbir.jpg"
+    },
+    {
+      "name": "Лук репчатый",
+      "price": null,
+      "unit": null,
+      "image": "prod-luk-repchatyj.jpg"
+    },
+    {
+      "name": "Помидор красный",
+      "price": null,
+      "unit": null,
+      "image": "prod-pomidor-krasny.jpg"
+    },
+    {
+      "name": "Петрушка",
+      "price": null,
+      "unit": null,
+      "image": "prod-petrushka.jpg"
+    },
+    {
+      "name": "Кедровые орехи (Pinenuts)",
+      "price": null,
+      "unit": null,
+      "image": "prod-pinenuts.jpg"
+    },
+    {
+      "name": "Цветная капуста \"Флорекс\" 400 г.",
+      "original_price": 188,
+      "sale_price": 168,
+      "unit": "руб",
+      "image": "prod-cvetnaya-kapusta.jpg"
+    },
+    {
+      "name": "Боярышник сушёный",
+      "price": null,
+      "unit": null,
+      "image": "prod-boyarishnika.jpg"
+    },
+    {
+      "name": "Горчица \"Русский аппетит\" русская в тюбике 200 гр.",
+      "price": 83,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Горчица \"Русский аппетит\" ст/банка 180 гр.",
+      "price": 89,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Уксус яблочный зелёный 6% 250мл",
+      "price": 60,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Горчица русская «Махеевъ» 140 гр.",
+      "price": 64,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Хрен Столовый «Махеевъ» 140 гр.",
+      "price": 98,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Уксусная кислота \"Сибирский уксус\" 70% 160 г",
+      "price": 89,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Семечки \"Бабкины семечки\" белые соленые 100гр.",
+      "price": 64,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Семечки \"Бабкины семечки\" жареные 100 г",
+      "price": 64,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Семечки \"Бабкины семечки\" жареные 300 г",
+      "price": 170,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Семечки \"Бабкины семечки\" жареные солёные 100 г",
+      "price": 70,
+      "unit": "руб",
+      "image": null
+    },
+    {
+      "name": "Семечки \"Бабкины семечки\" жареные солёные 300 г",
+      "price": 160,
+      "unit": "руб",
+      "image": null
+    }
+  ],
+  "catalog_products": {
+    "myaso": [
+      {"name": "Окорочок цыпленка бройлера замороженный вес.", "price": "400 руб за кг"},
+      {"name": "Стрипсы из белого куриного филе в оригинальной панировке вес.", "price": "1 335 руб за кг"},
+      {"name": "Грудка цыпленка бройлера (на подложке) вес.", "price": "520 руб за кг"},
+      {"name": "Утка \"Улыбино\" вес.", "price": "540 руб за кг"},
+      {"name": "Фарш свиной вес.", "price": "398 руб за кг"},
+      {"name": "Голень цыпленка бройлера \"Акашево\" вес.", "price": "426 руб"},
+      {"name": "Кости свиные вес. 1 кг.", "price": "75 руб за кг"},
+      {"name": "Кости говяжьи вес.", "price": "188 руб за кг"},
+      {"name": "Филе бедра куриного (красное мясо), 1 кг", "price": "598 руб за кг"},
+      {"name": "Мясо свиное \"Корейка\" вес.", "price": "600 руб за кг"},
+      {"name": "Шашлык Фирменный из свинины \"МангалОгонь\" 1,5 кг.", "price": "770 руб"},
+      {"name": "Сало свинины \"Фермерское\" вес. 1 кг.", "price": "600 руб за кг"},
+      {"name": "Баранина вес.", "price": "900 руб за кг"},
+      {"name": "Язык свиной (свежий) вес.", "price": "750 руб за кг"},
+      {"name": "Головы куриные (под заказ) 1 кг. вес.", "price": "150 руб за кг"},
+      {"name": "Сало свинины вес. 1 кг.", "price": "630 руб за кг"},
+      {"name": "Суповой набор из свинины вес.", "price": "245 руб за кг"},
+      {"name": "Суповой набор из курицы вес.", "price": "165 руб за кг"},
+      {"name": "Легкое говяжье вес.", "price": "225 руб за кг"},
+      {"name": "Сердце говяжье вес.", "price": "450 руб за кг"},
+      {"name": "Суповой набор мясной из говядины вес.", "price": "252 руб за кг"},
+      {"name": "Грудинка говядины (борщевая) вес.", "price": "1 080 руб за кг"},
+      {"name": "Антрекот говядины вес.", "price": "930 руб за кг"},
+      {"name": "Говядина котлетная (лопатка) вес.", "price": "1 185 руб за кг"}
+    ],
+    "gotovye-blyuda": [
+      {"name": "Суп-гуляш 300 гр. 100% натуральный продукт", "price": "251 руб"},
+      {"name": "Гречка по-купечески 300 гр. 100% натуральный продукт", "price": "285 руб"},
+      {"name": "Готовый шашлык из филе курицы 280 гр.", "price": "445 руб"},
+      {"name": "Солянка сборная из деликатесов (Домашнее производство) 1 шт", "price": "250 руб"}
+    ],
+    "ovoschi-griby": [
+      {"name": "Картофель белый вес.", "price": "80 руб за кг"},
+      {"name": "Чеснок (свежий урожай) вес.", "price": "690 руб за кг"},
+      {"name": "Лук репчатый (красный) 1 кг.", "price": "220 руб за кг"},
+      {"name": "Кинза 1 уп.", "price": "150 руб"},
+      {"name": "Корень Имбиря вес", "price": "885 руб за кг"},
+      {"name": "Баклажаны вес.", "price": "530 руб за кг"},
+      {"name": "Перец болгарский вес.", "price": "500 руб за кг"},
+      {"name": "Кабачки вес.", "price": "450 руб за кг"},
+      {"name": "Помидоры красные (Ташкент) вес.", "price": "525 руб за кг"},
+      {"name": "Чеснок вес.", "price": "615 руб за кг"},
+      {"name": "Укроп", "price": "910 руб за кг"},
+      {"name": "Свекла (свежий урожай) 1кг.", "price": "126 руб за кг"},
+      {"name": "Петрушка", "price": "910 руб за кг"},
+      {"name": "Пекинская капуста", "price": "265 руб за кг"},
+      {"name": "Морковь вес.", "price": "85 руб за кг"},
+      {"name": "Огурцы длинные гладкие вес.", "price": "500 руб за кг"},
+      {"name": "Лук репчатый вес.", "price": "85 руб за кг"},
+      {"name": "Лук зелёный", "price": "1 200 руб за кг"},
+      {"name": "Капуста белокачанная вес.", "price": "120 руб за кг"}
+    ],
+    "frukty": [
+      {"name": "яблоки белый налив вес. 1 кг", "price": "370 руб за кг"},
+      {"name": "Кукуруза жареная со вкусом барбекю 35гр.(Джинн)", "price": "71 руб"},
+      {"name": "Кукуруза жареная со вкусом двойного сыра и чили 35гр.(Джинн)", "price": "75 руб"},
+      {"name": "Семечки сырые вес.", "price": "375 руб за кг"},
+      {"name": "Плоды шиповника сушеные вес.", "price": "532 руб за кг"},
+      {"name": "Хурма свечка вес.", "price": "450 руб за кг"},
+      {"name": "Орех Бодом вес. 1 кг.", "price": "1 300 руб за кг"},
+      {"name": "Арахис очищенный вес. 1 кг", "price": "660 руб за кг"},
+      {"name": "Яблоки \"Айдаред\", вес", "price": "380 руб за кг"},
+      {"name": "Орехи Фундук жареный вес.", "price": "1 950 руб за кг"},
+      {"name": "Мандарины (ЮАР) вес. 1 кг.", "price": "450 руб за кг"},
+      {"name": "Кешью ядро 1 кг вес.", "price": "1 305 руб за кг"},
+      {"name": "Яблоки Джонатан вес.", "price": "365 руб за кг"},
+      {"name": "Яблоки Голден вес.", "price": "380 руб за кг"},
+      {"name": "Яблоки Фуши вес.", "price": "390 руб за кг"},
+      {"name": "Яблоки Грени вес.", "price": "380 руб за кг"},
+      {"name": "Чернослив вес.", "price": "560 руб за кг"},
+      {"name": "Орехи Фундук", "price": "1 950 руб за кг"},
+      {"name": "Орехи грецкие не очищенные вес.", "price": "470 руб за кг"},
+      {"name": "Кедровый орех очищенный (ядро) вес", "price": "4 200 руб за кг"},
+      {"name": "Помело вес.", "price": "365 руб за кг"},
+      {"name": "Арбуз вес.", "price": "85 руб за кг"},
+      {"name": "Орехи Миндаль", "price": "1 260 руб за кг"},
+      {"name": "Орехи грецкие очищенные", "price": "1 370 руб"}
+    ],
+    "svezhemorozhenaya-ryba": [
+      {"name": "Кижуч свежемороженый стейки вес.", "price": "1 268 руб за кг"},
+      {"name": "Филе Кеты свежемороженный вес.", "price": "1 950 руб за кг"},
+      {"name": "Камбала с/г белое брюшко свежемороженая вес", "price": "530 руб за кг"},
+      {"name": "Семга свежемороженая вес.", "price": "2 000 руб за кг"},
+      {"name": "Лосось без головы вес.", "price": "2 630 руб за кг"},
+      {"name": "Навага свежемороженная с/г вес", "price": "232 руб за кг"},
+      {"name": "Филе тилапии свежемороженое вес.", "price": "745 руб за кг"},
+      {"name": "Сельдь олюторская свежемороженая вес", "price": "488 руб за кг"},
+      {"name": "Камбала б/г желтое брюшко свежемороженая вес", "price": "538 руб за кг"},
+      {"name": "Окунь морской б/г свежемороженый вес", "price": "690 руб за кг"},
+      {"name": "Кефаль с/г свежемороженая вес", "price": "525 руб за кг"},
+      {"name": "Треска б/г свежемороженая вес", "price": "980 руб за кг"},
+      {"name": "Нерка б/г свежемороженая вес", "price": "1 650 руб за кг"},
+      {"name": "Сёмга с/г атлантическая свежемороженая вес.", "price": "1 820 руб за кг"},
+      {"name": "Корюшка с/г дальневосточная свежемороженая вес.", "price": "1 275 руб за кг"},
+      {"name": "Кижуч свежемороженый б/г вес", "price": "1 268 руб за кг"},
+      {"name": "Фарш минтая свежемороженый вес.", "price": "450 руб за кг"},
+      {"name": "Хек тушка б/г свежемороженый вес.", "price": "590 руб за кг"},
+      {"name": "Кета б/г свежемороженая вес.", "price": "1 120 руб за кг"},
+      {"name": "Скумбрия свежемороженая вес.", "price": "750 руб за кг"},
+      {"name": "Головы сёмги свежемороженые вес.", "price": "600 руб за кг"},
+      {"name": "Брюшки сёмги свежемороженые вес.", "price": "1 950 руб за кг"},
+      {"name": "Камбала б/г белое брюшко свежемороженая вес", "price": "530 руб за кг"},
+      {"name": "Минтай б/г свежемороженый (Сахалин) вес", "price": "330 руб за кг"}
+    ],
+    "kolbasa": [
+      {"name": "Колбаса \"Фирменная\" (МГС) вес.", "price": "397 руб за кг"},
+      {"name": "Колбаса \"Казачья\" белкозин (КМК) вес.", "price": "540 руб за кг"},
+      {"name": "Сервелат \"Элитный\" белкозин в/у вес.", "price": "1 277 руб за кг"},
+      {"name": "Колбаса \"Ливерная черева\" (ИвКо) вес.", "price": "294 руб за кг"},
+      {"name": "Сервелат \"Мясорубский Делюкс\" срез в/к в/у 300гр (Стародворье)", "price": "270 руб"},
+      {"name": "Холодец \"С хреном\" (Торговая площадь) 250 гр.", "price": "167 руб"},
+      {"name": "Холодец \"Классический\" 250 гр. \"Торговая площадь\"", "price": "167 руб"},
+      {"name": "Сардельки династия \"Баварские с сыром\" (Торговая Площадь) вес.", "price": "700 руб за кг"},
+      {"name": "Сосиски \"Сочинки с сыром\" (Стародворские колбасы) 400 гр.", "price": "247 руб"},
+      {"name": "Бекон с/к в/у нарезка (Стародворье)120гр.", "price": "270 руб"},
+      {"name": "Сосиски \"Баварские классические\" 350 г (Стародворские колбасы)", "price": "228 руб"},
+      {"name": "Колбаса варёная \"Бутербродная\" (Торговая Площадь) 350 г", "price": "211 руб"},
+      {"name": "Карбонат \"Праздничный\" в/у (ИвКо) вес.", "price": "1 087 руб за кг"},
+      {"name": "Докторская колбаса вареная (Торговая Площадь) 350гр.", "price": "282 руб"},
+      {"name": "Колбаса \"Стародворская со шпиком\" (Стародворье) вес.", "price": "405 руб за кг"},
+      {"name": "Колбаса п/к \"Сочинка зернистая с сочной грудинкой\" срез (Стародворье) 300 гр.", "price": "225 руб"},
+      {"name": "Колбаса п/к Сочинка рубленая с сочным окороком срез (Стародворье) 300гр.", "price": "239 руб"},
+      {"name": "Сосиски \"Молочные\" ГОСТ (Торговая площадь) 300гр.", "price": "263 руб"},
+      {"name": "Сосиски \"Баварские\" (Торговая площадь) 300 гр.", "price": "236 руб"},
+      {"name": "Колбаса \"Докторская ГОСТ\" (Торговая площадь) 350 г. п/а", "price": "282 руб"},
+      {"name": "Сосиски \"Сочинки сливочные\" (Стародворские колбасы) 400 гр.", "price": "260 руб"},
+      {"name": "Колбаса \"Стародворская с окороком\" 400 гр. (Стародворье)", "price": "276 руб"},
+      {"name": "Колбаса \"Стародворская со шпиком\" 370 гр. (Стародворье)", "price": "276 руб"},
+      {"name": "Колбаса вареная \"Сочинка\" 0,45кг.(Стародворье)", "price": "245 руб"}
+    ],
+    "detskaya-radost": [
+      {"name": "Живая карамель леденцы-хлопушки 7гр.", "price": "60 руб"},
+      {"name": "Конфета жидкая Тринкета Кола 70гр 1шт.", "price": "115 руб"},
+      {"name": "Мармелад «Jellybar» c начинкой в форме маракунса 9 гр.1шт.", "price": "42 руб"},
+      {"name": "Жевательная конфета с начинкой \"Molang\" 14 гр.(клубника,манго)1шт.", "price": "58 руб"},
+      {"name": "Драже Часики - мордашки сахарное 3 гр. 1шт.", "price": "55 руб"},
+      {"name": "Набор для пускания мыльных пузырей \"Милана Хаметова\" 50г.", "price": "72 руб"},
+      {"name": "Десерт в бутылочке конфитред \"Scary Store\" 30гр. 1шт.", "price": "64 руб"},
+      {"name": "Жевательная резинка дражжированная \"Буба Бабл Бар\" 4гр. 1шт.", "price": "11 руб"},
+      {"name": "Сладкий подарок в форме открытки \"Рофлоксеры\" 30гр.1шт.", "price": "228 руб"},
+      {"name": "Сладкие медали \"Рофлоксеры\" 25гр.1шт.", "price": "84 руб"},
+      {"name": "Драже в блоках \"Напугайка\"14 гр. 1 шт.", "price": "60 руб"},
+      {"name": "Драже в тубах \"ВЛАД А4\" карандаш 12 гр.", "price": "58 руб"},
+      {"name": "Драже в блоках \"Три кота\" фрутоминт 14 гр.", "price": "60 руб"},
+      {"name": "Карамель на палочке конфитрейд \"Juci Joy\" 11 гр.1шт.", "price": "18 руб"},
+      {"name": "Напиток \"Смешарики\" Крош Манго-апельсин 0,35мл.", "price": "104 руб"},
+      {"name": "Напиток \"Смешарики Пин\" Персик-маракуйя 0,35мл.", "price": "104 руб"},
+      {"name": "Напиток \"Смешарики Копатыч\" груша-яблоко 0,35мл.", "price": "104 руб"},
+      {"name": "Чай детский \"Hippo Bondi and Friends\" шиповник 25пак.", "price": "133 руб"},
+      {"name": "Жевательная резинка \"Карандаши\" 20гр. 1шт.", "price": "65 руб"},
+      {"name": "Жидкая карамель \"Влад А4\" 25 гр.", "price": "63 руб"},
+      {"name": "Зефирная косичка \"Куроми\" со вкусом черника 25 гр.", "price": "110 руб"},
+      {"name": "\"МОНСТРЫ НА КАНИКУЛАХ\" Сладкий попкорн с игрушкой 50г.", "price": "287 руб"},
+      {"name": "\"Щенячий патруль 2\" Сладкий попкорн с 3D игрушкой 50 г.", "price": "287 руб"},
+      {"name": "Жевательная резинка \"Чебурашка чувики\" 10 гр.", "price": "21 руб"}
+    ]
+  },
+  "about_text": "Везёт Вам - служба доставки продуктов в Новосибирске. Доставка продуктов на дом по городу и окрестностям. Покупать продукты питания на дом в нашей службе это легко и просто. Доставка на дом продуктов — ваш новый стиль жизни. Заказать продукты на дом ежедневно можно по телефону (383) 255-00-60, а так же по WhatsApp 89628350060 с 9-00 до 23-00 в выходные и праздники до 01 часа ночи. Продукты с доставкой на дом Новосибирск. Бесплатная доставка продуктов питания осуществляется при поручении, достигшем суммы согласно вашему району.",
+  "assets": {
+    "static_images": [
+      {"name": "logo", "file": "logo.png", "description": "Main site logo"},
+      {"name": "phone_icon", "file": "phone-icon.png", "description": "Phone icon (40px)"},
+      {"name": "whatsapp_icon", "file": "wa-icon.png", "description": "WhatsApp icon (40px)"},
+      {"name": "visa", "file": "visa.png", "description": "Visa payment logo"},
+      {"name": "mastercard", "file": "mastercard.png", "description": "MasterCard payment logo"},
+      {"name": "no_image", "file": "no-img.jpg", "description": "Default placeholder image"}
+    ],
+    "category_images": [
+      {"name": "sales", "file": "category-sales.jpg"},
+      {"name": "rolls", "file": "category-rolls.jpg"},
+      {"name": "meat", "file": "category-meat.jpg"},
+      {"name": "ready-meals", "file": "category-ready-meals.jpg"},
+      {"name": "vegetables", "file": "category-vegetables.jpg"},
+      {"name": "fruits", "file": "category-fruits.jpg"},
+      {"name": "fish", "file": "category-fish.jpg"},
+      {"name": "sausage", "file": "category-sausage.jpg"},
+      {"name": "kids", "file": "category-kids.jpg"}
+    ],
+    "product_images_note": "All product images are saved with descriptive names prefixed 'prod-'. Total product images: 90+"
+  }
+}
